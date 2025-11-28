@@ -1,0 +1,78 @@
+/* Auth Card Container */
+.auth-card {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 22px 24px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(20, 20, 40, 0.08);
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+/* Card Title */
+.auth-card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Form Labels */
+.auth-card label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* Input Fields */
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 15px;
+  transition: border-color 0.2s;
+}
+
+.auth-card input:focus {
+  border-color: #2b6ef6;
+}
+
+/* Buttons */
+.auth-card .btn {
+  width: 100%;
+  padding: 10px 12px;
+  background: #2b6ef6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.auth-card .btn:hover {
+  background: #1f55c7;
+}
+
+/* Error Message */
+.error {
+  background: #ffefef;
+  color: #900;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  border-left: 4px solid #d00;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

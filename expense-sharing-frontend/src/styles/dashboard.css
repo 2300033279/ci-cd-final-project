@@ -1,0 +1,85 @@
+/* Header row: title + create group input */
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+/* Create new group container */
+.new-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Input for new group name */
+.new-group input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.new-group input:focus {
+  border-color: #2b6ef6;
+}
+
+/* Grid layout for all group cards */
+.groups-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+/* Group Card */
+.group-card {
+  background: #ffffff;
+  padding: 16px 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(20, 20, 40, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.12s ease-in-out, box-shadow 0.12s;
+}
+
+/* Hover effect */
+.group-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(20, 20, 40, 0.1);
+}
+
+/* Group Info */
+.group-info h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.group-info .meta {
+  color: #666;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* Buttons inside group card */
+.group-card .btn.small {
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+/* Error message styling */
+.error {
+  background: #ffefef;
+  color: #900;
+  padding: 10px;
+  border-radius: 6px;
+  border-left: 4px solid #d00;
+  margin: 10px 0;
+  font-size: 14px;
+}
